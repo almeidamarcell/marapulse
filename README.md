@@ -1,5 +1,7 @@
 # Marapulse
 
+> **Discontinued (December 2026).** The hosted service at marapulse.com is shut down and this repository is archived. The code stays available under the existing license for anyone who wants to self-host.
+
 Embeddable feedback board for SaaS products. Collect feature requests, let users vote and comment, manage everything from an inline admin panel.
 
 Think Canny/Frill — but open-source, simpler, cheaper.
